@@ -1,0 +1,14 @@
+.dart_tool/
+.flutter/
+.flutter-plugins-dependencies
+build/
+.vercel/
+.env
+.env.*
+!.env.example
+*.iml
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx

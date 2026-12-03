@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acompanhe entregas, prazos e ocorrências com o Rota Clara.">
+  <meta name="theme-color" content="#164d40">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/rota-clara-32.png?v=brand1">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/rota-clara-180.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-title" content="Rota Clara">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <style>
+    html, body { margin: 0; background: #f4f7f3; }
+    #startup { position: fixed; inset: 0; display: flex; align-items: center;
+      justify-content: center; flex-direction: column; color: #142925; font-family: Arial, sans-serif; }
+    #startup img { width: 96px; height: 96px; }
+    #startup h1 { font-size: 24px; margin: 18px 0; }
+  </style>
+  <title>Rota Clara</title>
+</head>
+<body>
+  <div id="startup" role="status" aria-label="Iniciando Rota Clara">
+    <img src="icons/rota-clara-splash.png" alt="">
+    <h1>Rota Clara</h1>
+    <p id="startup-status">Carregando…</p>
+  </div>
+  <noscript>Ative o JavaScript para abrir o Rota Clara.</noscript>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
