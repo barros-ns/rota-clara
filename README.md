@@ -135,5 +135,3 @@ flutter build apk --release --target-platform android-arm64 "--dart-define=SUPAB
 ```
 
 O APK ARM64 destina-se à instalação direta em aparelhos compatíveis. A propriedade `shrink` desativa o R8 nesta compilação de baixo consumo de memória. Faça cópias seguras dos arquivos de assinatura. Uma versão de testes com o mesmo identificador e assinatura diferente precisa ser desinstalada antes da instalação da release. A desinstalação apaga os dados locais do aplicativo no aparelho.
-
-Veja os resultados da revisão e as limitações em [Relatório da Etapa 7](docs/RELEASE_UI_UX.md).
